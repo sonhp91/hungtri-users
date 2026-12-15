@@ -1,8 +1,8 @@
 {
   "users": [
     { "username": "demo", "password": "demo" },
-    { "username": "hungtri.com.vn", "password": "Hungtripro_123456789" }
-    { "username": "tb_khanh@hungtri.com", "password": "Hungtripro_123456789" }
-    { "username": "tq_thuat@hungtri.com", "password": "Hungtripro_123456789" }
+    { "username": "hungtri.com.vn", "password": "Hungtripro_123456789"}
+    { "username": "tb_khanh@hungtri.com", "password": "Hungtripro_123456789"}
+    { "username": "tq_thuat@hungtri.com", "password": "Hungtripro_123456789"}
   ]
 }
